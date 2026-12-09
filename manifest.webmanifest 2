@@ -1,0 +1,17 @@
+{
+  "name": "Caudal — Finanzas",
+  "short_name": "Caudal",
+  "description": "Finanzas personales de Pedro: Bs, dólar y euro BCV, USDT, cobrar/pagar y fijos.",
+  "lang": "es-VE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1F3A",
+  "theme_color": "#0B1F3A",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
